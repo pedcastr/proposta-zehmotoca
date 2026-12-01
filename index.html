@@ -4,19 +4,19 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Proposta Zeh Motoca</title>
-<meta name="description" content="Um sistema de locação integrado de ponta a ponta: SafeLock, rastreamento, DETRAN, banco e WhatsApp trabalhando sozinhos para a Zeh Motoca." />
+<meta name="description" content="Um sistema de locação integrado de ponta a ponta: Brick, rastreamento, DETRAN, banco e WhatsApp trabalhando sozinhos para a Zeh Motoca." />
 <meta name="theme-color" content="#0c0c0d" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="pt_BR" />
 <meta property="og:site_name" content="Proposta · Zeh Motoca" />
 <meta property="og:url" content="https://pedcastr.github.io/proposta-zehmotoca/" />
 <meta property="og:title" content="Zeh Motoca · a operação inteira conectada" />
-<meta property="og:description" content="SafeLock, rastreamento, DETRAN, banco e VozChat integrados num só sistema. Sem limite de usuários, motos, locatários ou investidores." />
-<meta property="og:image" content="https://pedcastr.github.io/proposta-zehmotoca/og-image.png" />
+<meta property="og:description" content="Brick, rastreamento, DETRAN, banco e VozChat integrados num só sistema. Sem limite de usuários, motos, locatários ou investidores." />
+<meta property="og:image" content="https://pedcastr.github.io/proposta-zehmotoca/og-image.png?v=2" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://pedcastr.github.io/proposta-zehmotoca/og-image.png" />
+<meta name="twitter:image" content="https://pedcastr.github.io/proposta-zehmotoca/og-image.png?v=2" />
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png?v=3" />
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png?v=3" />
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=3" />
@@ -341,9 +341,6 @@ h3{font-weight:850}
 .amount small{font-size:22px;letter-spacing:0;font-weight:700;vertical-align:.9em;margin-right:4px}
 .amount .per{font-size:20px;vertical-align:baseline;margin-left:6px;letter-spacing:0}
 .parc-t{font-weight:700;font-size:17px}
-.parc6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:18px 0 26px}
-.parc6 div{background:rgba(0,0,0,.1);box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);padding:10px 2px;text-align:center;font-size:13px;font-weight:800}
-.parc6 small{display:block;font-family:var(--mono);font-weight:500;font-size:11px}
 .date{margin-top:14px;padding:14px 18px;border-left:3px solid var(--y);background:rgba(255,225,5,.07);font-weight:800;font-size:17px}
 .date small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;color:var(--mutd);font-weight:500;margin-bottom:2px}
 .price.main .ticks li{color:#0c0c0d}
@@ -405,7 +402,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .steps{grid-template-columns:1fr 1fr}
  .cards,.groups,.mods{grid-template-columns:1fr}
  .teaser{padding:20px}
- .parc6{grid-template-columns:repeat(3,minmax(0,1fr))}
  .group:nth-child(2n){padding-left:0;border-left:0}
  .price{padding:28px 22px}
  .filial{grid-template-columns:1fr;gap:10px;padding:22px}
@@ -426,6 +422,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  *,*::before,*::after{animation:none!important;transition:none!important}
  .rv{opacity:1;transform:none}
 }
+
+/* telas do sistema */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:44px 0 22px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--ink2);color:#e6e6ea;font:600 15px Archivo,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.tabs button:hover{background:var(--ink4)}
+.tabs button.on{background:var(--y);border-color:var(--y);color:#0c0c0d;font-weight:800}
+.win{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line),0 50px 90px -30px #000}
+.win-top{display:flex;align-items:center;gap:7px;padding:12px 16px;background:var(--ink3);font-family:var(--mono);font-size:12px;color:var(--mutd)}
+.win-top i{width:10px;height:10px;border-radius:50%;background:#4a4a50}
+.win-top span{margin-left:10px}.win-top em{font-style:normal;color:var(--y)}
+.win-img{display:block;cursor:zoom-in}
+.win-img img{width:100%;height:auto;transition:opacity .2s}
+.win-cap{margin-top:18px;font-size:17px;color:var(--mutd)}
+
+/* app */
+.stores{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.stores>*{min-width:0}
+.stores h2{font-size:clamp(34px,4.2vw,54px)}
+.stores .ticks{margin-top:28px}.stores .ticks li{color:var(--txt)}.stores .ticks li::before{background:var(--txt)}
+.ilu{margin-top:22px;font-size:14px;color:var(--mut)}
+.stores-v{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.stores-v figure:last-child{margin-top:48px}
+.ph{padding:7px;border-radius:34px;background:#0c0c0d;box-shadow:0 30px 50px -24px rgba(0,0,0,.5)}
+.ph img{width:100%;height:auto;border-radius:27px}
+#app figcaption{margin-top:16px;font-size:15px;line-height:1.4;color:var(--mut)}
+#app figcaption b{display:block;color:var(--txt);font-size:17px;font-weight:850}
+.stores-v figcaption{text-align:center}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:26px}
+.phones.six{grid-template-columns:repeat(6,1fr);gap:18px}
+.six .ph{padding:5px;border-radius:24px}.six .ph img{border-radius:19px}
+
+/* valores por filial */
+.amount.txt{font-size:clamp(38px,4.6vw,60px)}
+.zero{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:24px 0;padding:16px 18px;border-radius:10px;border:1px solid currentColor;font-size:16px}
+.zero b{font-size:20px;font-weight:900}
+@media(max-width:900px){.stores{grid-template-columns:1fr}.phones,.phones.six{display:flex;overflow-x:auto;margin-inline:-22px;padding:0 22px 12px}.phones figure{flex:0 0 220px}}
+@media(max-width:760px){.tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-22px;padding:0 22px 6px}.tabs button{flex:none}.win-img{overflow-x:auto}.win-img img{width:860px;max-width:none}.stores-v{gap:12px}.stores-v .ph{padding:5px;border-radius:24px}.stores-v .ph img{border-radius:19px}}
 </style>
 </head>
 <body>
@@ -437,7 +470,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <ul>
       <li><a href="#integracoes">Integrações</a></li>
       <li><a href="#velocidade">Velocidade</a></li>
+      <li><a href="#telas">Telas</a></li>
       <li><a href="#plataforma">Plataforma</a></li>
+      <li><a href="#app">App</a></li>
       <li><a href="#sem-limites">Sem limites</a></li>
       <li><a href="#referencias">Referências</a></li>
     </ul>
@@ -448,9 +483,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header class="hero" id="topo">
   <div class="wrap hero-g">
     <div>
-      <div class="hero-tag rv"><img src="img/logo.png" alt="Zeh Motoca" /><span>Proposta para a <b>Zeh Motoca · Fortaleza</b></span></div>
+      <div class="hero-tag rv"><img src="img/logo.png" alt="Zeh Motoca" /><span>Proposta para a <b>Zeh Motoca · Fortaleza e filiais</b></span></div>
       <h1 class="rv d1">A operação inteira <span class="hl">conectada.</span></h1>
-      <p class="lead rv d2">Vocês já têm sistema e aplicativo. O próximo passo é outro: um sistema em que SafeLock, rastreamento, DETRAN, banco e WhatsApp conversam entre si e fazem sozinhos o que hoje ainda depende de alguém.</p>
+      <p class="lead rv d2">Vocês já têm sistema e aplicativo. O próximo passo é outro: um sistema em que Brick, rastreamento, DETRAN, banco e WhatsApp conversam entre si e fazem sozinhos o que hoje ainda depende de alguém.</p>
       <div class="ctas rv d3"><a class="btn" href="#integracoes">Ver as integrações <span class="ar">→</span></a><a class="btn line" href="#investimento">Investimento</a></div>
     </div>
     <div class="rv d2">
@@ -458,7 +493,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="feed-top"><span>zehmotoca · eventos de hoje</span><span class="live">ao vivo</span></div>
         <ol data-play data-ms="1500" data-hold="4">
           <li data-in="1"><time>08:02</time><span class="src s-wa">WHATSAPP</span><span>Lead novo. O bot pede CNH e comprovante de endereço.</span></li>
-          <li data-in="2"><time>08:03</time><span class="src s-sl">SAFELOCK</span><span>Consulta feita sozinha. Risco baixo, lead movido para <b>Passou na análise</b>.</span></li>
+          <li data-in="2"><time>08:03</time><span class="src s-sl">BRICK</span><span>Consulta feita sozinha. Risco baixo, lead movido para <b>Passou na análise</b>.</span></li>
           <li data-in="3"><time>08:19</time><span class="src s-ct">CONTRATO</span><span>Contrato assinado com selfie. Moto PMR-4H21 vinculada.</span></li>
           <li data-in="4"><time>08:19</time><span class="src s-bk">BANCO</span><span>52 semanas geradas, cada uma com Pix e boleto.</span></li>
           <li data-in="5"><time>09:40</time><span class="src s-dt">DETRAN</span><span>Multa encontrada e somada à semana do locatário certo.</span></li>
@@ -485,7 +520,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="lead rv d2">A diferença aparece na velocidade. Cada etapa que exige alguém abrir outra tela, copiar um dado ou lembrar de um prazo vira fila. Quando as ferramentas estão integradas, essa etapa simplesmente deixa de existir.</p>
     <div class="vs rv d2">
       <div class="vs-row h"><span>Etapa</span><span>Quando depende de alguém</span><span>Com o sistema integrado</span></div>
-      <div class="vs-row"><strong>Análise do locatário</strong><span class="old">Pedir os documentos, consultar na SafeLock, voltar ao WhatsApp e mover o lead à mão.</span><span class="new">O bot recebe a CNH, consulta a SafeLock e põe o lead em "Passou" ou "Não passou".</span></div>
+      <div class="vs-row"><strong>Análise do locatário</strong><span class="old">Pedir os documentos, consultar o locatário, voltar ao WhatsApp e mover o lead à mão.</span><span class="new">O bot recebe a CNH, consulta a Brick e põe o lead em "Passou" ou "Não passou".</span></div>
       <div class="vs-row"><strong>Cobrança</strong><span class="old">Gerar Pix e boleto, enviar um por um e conferir o extrato para dar baixa.</span><span class="new">O contrato já nasce com todas as semanas geradas. Pagou, baixou sozinho.</span></div>
       <div class="vs-row"><strong>Multas e débitos</strong><span class="old">Consultar placa por placa, descobrir quem estava com a moto e lançar a cobrança.</span><span class="new">A multa chega do DETRAN, é associada ao contrato e entra na semana do locatário.</span></div>
       <div class="vs-row"><strong>Inadimplência</strong><span class="old">Perceber o atraso, ligar para o rastreador e pedir o bloqueio.</span><span class="new">Venceu sem pagar, a moto é bloqueada. Pagou, é desbloqueada. Com registro de tudo.</span></div>
@@ -502,9 +537,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
     <div class="int first">
       <div class="int-t rv">
-        <span class="int-n">2.1 · ATENDIMENTO + SAFELOCK</span>
+        <span class="int-n">2.1 · ATENDIMENTO + BRICK</span>
         <h3>O bot atende, consulta e já decide a coluna.</h3>
-        <p>A Zeh Motoca já usa a SafeLock. No sistema, ela fica dentro do atendimento: o chatbot recebe os documentos pelo WhatsApp, faz a consulta na hora e o lead cai sozinho na coluna certa do funil.</p>
+        <p>A análise da Brick fica dentro do atendimento: o chatbot recebe os documentos pelo WhatsApp, faz a consulta na hora e o lead cai sozinho na coluna certa do funil.</p>
         <ul class="ticks">
           <li>Lê a CNH enviada e faz a consulta sem ninguém digitar CPF</li>
           <li>Coloca o lead em "Em análise" e depois em "Passou" ou "Não passou"</li>
@@ -525,7 +560,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           </div>
           <div class="kb">
             <div class="col" style="--c:#4a9eff"><h4>Novo</h4><div class="card" data-in="1" data-out="3"><b>Diego R.</b><span class="tag t-w">Aguardando CNH</span></div></div>
-            <div class="col" style="--c:var(--warn)"><h4>Em análise</h4><div class="card" data-in="3" data-out="6"><b>Diego R.</b><span class="tag t-w">Consultando SafeLock</span><small>agora</small></div><div class="card"><b>Lia M.</b><span class="tag t-w">Risco médio</span><small>gestor decide</small></div></div>
+            <div class="col" style="--c:var(--warn)"><h4>Em análise</h4><div class="card" data-in="3" data-out="6"><b>Diego R.</b><span class="tag t-w">Consultando Brick</span><small>agora</small></div><div class="card"><b>Lia M.</b><span class="tag t-w">Risco médio</span><small>gestor decide</small></div></div>
             <div class="col" style="--c:var(--ok)"><h4>Passou</h4><div class="card new" data-in="6"><b>Diego R.</b><span class="tag t-ok">Risco baixo</span><small>bot · em 41 s</small></div><div class="card"><b>Caio P.</b><span class="tag t-ok">Aprovado</span></div></div>
           </div>
         </div>
@@ -673,7 +708,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="bar"><i></i></div>
       <div class="steps">
         <div class="step"><time>min 0</time><b>Lead no WhatsApp</b><p>O bot atende na hora, de dia ou de noite.</p></div>
-        <div class="step"><time>min 1</time><b>Análise SafeLock</b><p>Consulta e coluna do funil, sem digitação.</p></div>
+        <div class="step"><time>min 1</time><b>Análise Brick</b><p>Consulta e coluna do funil, sem digitação.</p></div>
         <div class="step"><time>min 15</time><b>Contrato e vistoria</b><p>Assinatura com selfie e vistoria pelo celular.</p></div>
         <div class="step"><time>min 16</time><b>Cobranças prontas</b><p>Todas as semanas com Pix e boleto.</p></div>
         <div class="step"><time>todo dia</time><b>Rua monitorada</b><p>Multa, atraso, bloqueio e manutenção no automático.</p></div>
@@ -683,9 +718,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<section id="telas">
+  <div class="wrap">
+    <div class="k rv"><b>04</b>Por dentro do sistema</div>
+    <h2 class="rv d1">O sistema por dentro, <span class="yel">com a cara da Zeh Motoca.</span></h2>
+    <p class="lead rv d2">Escolha uma área e veja a tela. Os nomes e valores são de demonstração.</p>
+    <div class="tabs rv" id="tlTabs"><button type="button" class="on" aria-pressed="true" data-i="dash-topo" data-c="Locações, ordens de serviço, frota e ocupação num só painel.">Dashboard</button><button type="button" aria-pressed="false" data-i="dash-dinheiro" data-c="Recebido, despesas, lucro e mora do período, comparados ao mês anterior.">Dinheiro</button><button type="button" aria-pressed="false" data-i="dash-receita" data-c="Receita mês a mês e entradas de cada dia.">Receita</button><button type="button" aria-pressed="false" data-i="mapa" data-c="A frota inteira no mapa, com filtros de movimento, atraso, devolução e motos paradas.">Rastreamento</button><button type="button" aria-pressed="false" data-i="multas" data-c="Multas que chegam do DETRAN já com locatário, cobrança e aceite.">Multas</button><button type="button" aria-pressed="false" data-i="multa-semana" data-c="O aluguel e a multa na mesma cobrança.">Multa na semana</button><button type="button" aria-pressed="false" data-i="brick" data-c="Consultas dentro do sistema, com o risco e a decisão do administrador.">Brick</button><button type="button" aria-pressed="false" data-i="brick-laudo" data-c="O laudo aberto: motivos, matriz de risco e PDF para baixar.">Laudo</button><button type="button" aria-pressed="false" data-i="vistoria" data-c="Cada item feito só com a câmera, esperando a conferência da equipe.">Vistoria</button><button type="button" aria-pressed="false" data-i="manutencao" data-c="Troca de óleo de cada moto: em dia, chegando ou vencida.">Manutenção</button><button type="button" aria-pressed="false" data-i="os" data-c="OS esperando aprovação, com o antes e o depois do valor.">Ordens de serviço</button><button type="button" aria-pressed="false" data-i="oficinas" data-c="Quanto cada oficina recebeu, o que há a pagar e o que falta aprovar.">Oficinas</button><button type="button" aria-pressed="false" data-i="contas-pagar" data-c="Contas da empresa e da frota, com vencimento, categoria e baixa.">Contas a pagar</button><button type="button" aria-pressed="false" data-i="investidores" data-c="As motos de cada investidor e o fechamento do mês.">Investidores</button></div>
+    <div class="win rv">
+      <div class="win-top"><i></i><i></i><i></i><span>sistema · <em id="tlName">Dashboard</em></span></div>
+      <a class="win-img" id="tlLink" href="img/sistema/dash-topo.jpg" target="_blank" rel="noopener" aria-label="Abrir a imagem em tamanho real"><img id="tlImg" src="img/sistema/dash-topo.jpg" width="1440" height="717" alt="Tela do sistema: Dashboard" /></a>
+    </div>
+    <p class="win-cap" id="tlCap" aria-live="polite">Locações, ordens de serviço, frota e ocupação num só painel.</p>
+  </div>
+</section>
+
 <section id="plataforma">
   <div class="wrap">
-    <div class="k rv"><b>04</b>Muito além das integrações</div>
+    <div class="k rv"><b>05</b>Muito além das integrações</div>
     <h2 class="rv d1">As integrações são só a parte visível. <span class="yel">O resto do sistema vai bem mais longe.</span></h2>
     <p class="lead rv d2">Cada rotina da locadora tem uma ferramenta pensada para locação de motos: do contrato à vistoria, da oficina ao repasse do investidor. Três delas, para começar:</p>
 
@@ -706,7 +755,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             </div>
           </div>
         </div>
-        <span class="int-n">4.1 · CONTRATO DIGITAL</span>
+        <span class="int-n">5.1 · CONTRATO DIGITAL</span>
         <h3>Assinado pelo celular, com selfie.</h3>
         <p>O contrato sai preenchido com os dados do cadastro e da moto. O locatário assina pelo celular com selfie, e data, hora e IP ficam registrados. Aditivos, troca de moto e quitação seguem o mesmo caminho.</p>
       </article>
@@ -724,7 +773,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             <div class="next" data-in="7"><small>PRÓXIMAS VISTORIAS PROGRAMADAS</small>18/12 · 17/01 · 16/02</div>
           </div>
         </div>
-        <span class="int-n">4.2 · VISTORIA PADRÃO LOCALIZA</span>
+        <span class="int-n">5.2 · VISTORIA PADRÃO LOCALIZA</span>
         <h3>Faz uma vez e as próximas já ficam agendadas.</h3>
         <p>Vistoria item a item pela câmera do celular, com fotos, avarias anotadas e assinatura do locatário com selfie. A de entrega já programa as periódicas e a de devolução compara tudo com a primeira.</p>
       </article>
@@ -743,7 +792,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             <div class="okos" data-in="3">OS 3381 aprovada pelo gestor no celular</div>
           </div>
         </div>
-        <span class="int-n">4.3 · OFICINA E ESTOQUE</span>
+        <span class="int-n">5.3 · OFICINA E ESTOQUE</span>
         <h3>O mecânico tem o próprio aplicativo.</h3>
         <p>Uma versão do app da equipe feita para a oficina. O mecânico vê as motos que estão com ele, abre a OS com fotos e consulta o estoque. As peças entram pelo XML da nota fiscal, sem digitar item por item.</p>
       </article>
@@ -772,11 +821,37 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<section class="light" id="app">
+  <div class="wrap">
+    <div class="stores">
+      <div>
+        <div class="k rv"><b>06</b>Aplicativo nas lojas</div>
+        <h2 class="rv d1">A Zeh Motoca na Google Play <span class="hl">e na App Store.</span></h2>
+        <p class="lead rv d2">Um aplicativo com a logo e as cores da Zeh Motoca nas duas lojas. O locatário resolve a semana pelo celular, e a equipe acompanha a operação de onde estiver.</p>
+        <ul class="ticks rv d3">
+          <li>O locatário paga no Pix e acompanha contrato, multas e vistorias até a compra da moto</li>
+          <li>A troca de óleo é registrada com foto e vídeo</li>
+          <li>A equipe aprova OS, vê o rastreamento e recebe os alertas</li>
+        </ul>
+        <p class="ilu rv d3">Prévia de como o app aparece nas lojas.</p>
+      </div>
+      <div class="stores-v rv d2">
+        <figure><div class="ph"><img src="img/app/google-play.jpg" alt="Prévia do app da Zeh Motoca na Google Play" loading="lazy" /></div><figcaption><b>Google Play</b></figcaption></figure>
+        <figure><div class="ph"><img src="img/app/app-store.jpg" alt="Prévia do app da Zeh Motoca na App Store" loading="lazy" /></div><figcaption><b>App Store</b></figcaption></figure>
+      </div>
+    </div>
+    <p class="sub rv">App do locatário</p>
+    <div class="phones rv"><figure><div class="ph"><img src="img/app/inicio.jpg" alt="Tela do app: Tudo da moto" loading="lazy" /></div><figcaption><b>Tudo da moto</b>Quilometragem, vencimentos e avisos.</figcaption></figure><figure><div class="ph"><img src="img/app/financeiro.jpg" alt="Tela do app: Pix em um toque" loading="lazy" /></div><figcaption><b>Pix em um toque</b>Copia o código e paga a semana.</figcaption></figure><figure><div class="ph"><img src="img/app/oleo.jpg" alt="Tela do app: Troca de óleo" loading="lazy" /></div><figcaption><b>Troca de óleo</b>Registro com fotos, passo a passo.</figcaption></figure><figure><div class="ph"><img src="img/app/vistoria.jpg" alt="Tela do app: Vistoria" loading="lazy" /></div><figcaption><b>Vistoria</b>Fotos, assinaturas e laudo guardados.</figcaption></figure></div>
+    <p class="sub rv">App da equipe</p>
+    <div class="phones six rv"><figure><div class="ph"><img src="img/app/equipe-inicio.jpg" alt="Tela do app: Tudo a um toque" loading="lazy" /></div><figcaption><b>Tudo a um toque</b>Clientes, contratos, rastreamento e multas no mesmo menu.</figcaption></figure><figure><div class="ph"><img src="img/app/equipe-rastreamento.jpg" alt="Tela do app: Rastreamento" loading="lazy" /></div><figcaption><b>Rastreamento</b>Onde cada moto está, de qualquer lugar.</figcaption></figure><figure><div class="ph"><img src="img/app/equipe-brick.jpg" alt="Tela do app: Análise no celular" loading="lazy" /></div><figcaption><b>Análise no celular</b>Leads do VozChat já consultados, com o risco e o botão de aprovar.</figcaption></figure><figure><div class="ph"><img src="img/app/equipe-contratos.jpg" alt="Tela do app: Contratos" loading="lazy" /></div><figcaption><b>Contratos</b>Todos os contratos de promessa de compra, com atraso e vencimento.</figcaption></figure><figure><div class="ph"><img src="img/app/equipe-contrato.jpg" alt="Tela do app: Contrato aberto" loading="lazy" /></div><figcaption><b>Contrato aberto</b>Prazo, locatário e atalhos para WhatsApp e financeiro.</figcaption></figure><figure><div class="ph"><img src="img/app/equipe-multas.jpg" alt="Tela do app: Multas" loading="lazy" /></div><figcaption><b>Multas</b>Cada multa com o locatário e o aceite.</figcaption></figure></div>
+  </div>
+</section>
+
 <section id="sem-limites" class="alt">
   <div class="wrap">
-    <div class="k rv"><b>05</b>Sem limites</div>
-    <h2 class="rv d1">A Zeh Motoca cresce. <span class="yel">A mensalidade, não.</span></h2>
-    <p class="lead rv d2">Nada de cobrança por usuário, por moto ou por contrato. A manutenção é fixa, para a operação crescer o quanto precisar.</p>
+    <div class="k rv"><b>07</b>Sem limites</div>
+    <h2 class="rv d1">A filial cresce. <span class="yel">A mensalidade, não.</span></h2>
+    <p class="lead rv d2">Nada de cobrança por usuário, por moto ou por contrato. A manutenção de cada filial é fixa, para a operação crescer o quanto precisar.</p>
     <div class="nolim">
       <div class="rv"><b>∞</b><strong>Usuários</strong><span>Equipe inteira, cada um com seu perfil de acesso</span></div>
       <div class="rv d1"><b>∞</b><strong>Motos</strong><span>Frota de qualquer tamanho, sem faixa de preço</span></div>
@@ -792,7 +867,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="light" id="referencias">
   <div class="wrap">
-    <div class="k rv"><b>06</b>Referências</div>
+    <div class="k rv"><b>08</b>Referências</div>
     <h2 class="rv d1">Uma indicação <span class="hl">da Zé Loc.</span></h2>
     <div class="ref rv d2">
       <img src="img/clientes/zeloc.png" alt="Zé Loc" />
@@ -821,39 +896,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="investimento">
   <div class="wrap">
-    <div class="k rv"><b>07</b>Investimento</div>
-    <h2 class="rv d1">Uma implantação. <span class="yel">Toda a rede pronta para crescer.</span></h2>
+    <div class="k rv"><b>09</b>Investimento</div>
+    <h2 class="rv d1">O mesmo sistema de Fortaleza, <span class="yel">pronto para a sua filial.</span></h2>
+    <p class="lead rv d2">A filial que usar o sistema igual ao da Zeh Motoca Fortaleza não paga implantação, só a manutenção mensal.</p>
     <div class="prices rv d2">
       <div class="price main">
-        <span class="kk">Implantação · Filial Fortaleza</span>
-        <div class="amount"><small>R$</small>30.000</div>
-        <p class="parc-t">em 6 parcelas de R$ 5.000</p>
-        <div class="parc6"><div><small>1ª</small>R$ 5 mil</div><div><small>2ª</small>R$ 5 mil</div><div><small>3ª</small>R$ 5 mil</div><div><small>4ª</small>R$ 5 mil</div><div><small>5ª</small>R$ 5 mil</div><div><small>6ª</small>R$ 5 mil</div></div>
+        <span class="kk">Filial igual a Fortaleza</span>
+        <div class="amount"><small>R$</small>2.500<span class="per">/mês</span></div>
+        <p class="parc-t">manutenção por filial, com VozChat</p>
+        <div class="zero"><span>Implantação</span><b>Sem custo</b></div>
         <ul class="ticks">
-          <li>Sistema completo de locação com a marca Zeh Motoca</li>
-          <li>Integrações com SafeLock, rastreamento, DETRAN e banco</li>
-          <li>Chatbot de atendimento e funil de análise automático</li>
-          <li>Migração dos dados do sistema atual e treinamento da equipe</li>
+          <li>O mesmo sistema da Zeh Motoca Fortaleza, com pequenos ajustes para a filial</li>
+          <li>VozChat: WhatsApp oficial, chatbot e funil de análise</li>
+          <li>Integrações com Brick, rastreamento, DETRAN e banco</li>
           <li>App do locatário e app da equipe</li>
-        </ul>
-      </div>
-      <div class="price">
-        <span class="kk" style="color:var(--mutd)">Manutenção mensal</span>
-        <div class="amount"><small>R$</small><span id="mens">2.500</span><span class="per">/mês</span></div>
-        <button class="plan on" type="button" data-v="2.500"><span><b>Com VozChat</b><span>Sistema + WhatsApp oficial integrado</span></span><strong>R$ 2.500</strong></button>
-        <button class="plan" type="button" data-v="2.000"><span><b>Sem VozChat</b><span>Somente o sistema e as integrações</span></span><strong>R$ 2.000</strong></button>
-        <div class="date"><small>PRIMEIRO PAGAMENTO DA MANUTENÇÃO</small>20 de fevereiro de 2027</div>
-        <ul class="ticks" style="margin-top:22px;font-size:15px">
           <li>Usuários, motos, locatários e investidores ilimitados</li>
           <li>Atualizações, suporte, backups e monitoramento</li>
         </ul>
       </div>
+      <div class="price">
+        <span class="kk" style="color:var(--mutd)">Filial com mudanças específicas</span>
+        <div class="amount txt">A combinar</div>
+        <p class="parc-t" style="color:var(--mutd)">implantação, cobrada à parte</p>
+        <div class="zero"><span>Manutenção com VozChat</span><b>R$ 2.500/mês</b></div>
+        <ul class="ticks">
+          <li>Para a filial que precisar de algo diferente do sistema de Fortaleza</li>
+          <li>O valor depende do que for pedido e é combinado antes de começar</li>
+        </ul>
+      </div>
     </div>
     <div class="filial rv">
-      <b>Demais filiais</b>
-      <p><strong>Sem custo de implantação.</strong> Cada nova filial entra no sistema já pronto, pagando apenas uma manutenção mensal, com valor a ser definido em conjunto com a franqueadora.</p>
+      <b>Como funciona</b>
+      <p><strong>Cada filial paga a própria manutenção.</strong> A implantação só é cobrada quando a filial pede mudanças específicas.</p>
     </div>
-    <p class="third rv">Custos de terceiros ficam na conta da empresa: mensagens oficiais do WhatsApp cobradas pela Meta, tarifas bancárias de Pix e boleto, rastreamento, consultas SafeLock e consultas ao DETRAN quando houver cobrança.</p>
+    <p class="third rv">Custos de terceiros ficam na conta da empresa: mensagens oficiais do WhatsApp cobradas pela Meta, tarifas bancárias de Pix e boleto, rastreamento, consultas Brick e consultas ao DETRAN quando houver cobrança.</p>
   </div>
 </section>
 
@@ -866,7 +942,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<footer><div class="wrap"><span>Proposta preparada por <b style="color:#fff">Pedro Castro</b> para a <a href="https://www.instagram.com/zehmotocafortaleza/" target="_blank" rel="noopener">@zehmotocafortaleza</a></span><span>Fortaleza · novembro de 2026</span></div></footer>
+<footer><div class="wrap"><span>Proposta preparada por <b style="color:#fff">Pedro Castro</b> para a <a href="https://www.instagram.com/zehmotocafortaleza/" target="_blank" rel="noopener">@zehmotocafortaleza</a></span><span>Fortaleza · dezembro de 2026</span></div></footer>
 
 <a class="fab" id="waFab" target="_blank" rel="noopener" aria-label="Falar com Pedro no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.9 5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-3-1-5.6-3.5-6.8-6.1-.5-1.1-.6-2.4.4-3.5.3-.3.6-.4.9-.4h.6c.2 0 .5 0 .7.5l.9 2.1c.1.2.1.4 0 .6l-.7 1c-.1.2-.2.4 0 .6.7 1.2 1.7 2.1 3 2.7.2.1.4.1.6-.1l.9-1c.2-.2.4-.2.6-.1l2 .9c.5.2.6.4.6.6.1.2.1.6.2.9Z"/></svg><span>Falar no WhatsApp</span></a>
 
@@ -925,8 +1001,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
   [].forEach.call(document.querySelectorAll('[data-play]'),player);
 
-  var P=document.querySelectorAll('.plan');
-  [].forEach.call(P,function(b){b.onclick=function(){[].forEach.call(P,function(x){x.classList.remove('on')});b.classList.add('on');$('mens').textContent=b.dataset.v}});
+  // telas do sistema: cada botão troca o print (no celular, começa depois do menu lateral)
+  var tb=[].slice.call(document.querySelectorAll('#tlTabs button')),im=$('tlImg'),lk=$('tlLink');
+  function side(){lk.scrollLeft=lk.scrollWidth>lk.clientWidth?lk.scrollWidth*.164:0}
+  im.addEventListener('load',function(){im.style.opacity=1;side()});
+  tb.forEach(function(b){b.onclick=function(){
+    if(b.classList.contains('on'))return;
+    tb.forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
+    var s='img/sistema/'+b.dataset.i+'.jpg';im.style.opacity=0;im.src=s;im.alt='Tela do sistema: '+b.textContent;lk.href=s;
+    $('tlName').textContent=b.textContent;$('tlCap').textContent=b.dataset.c}});
+  addEventListener('resize',side);side();
 })();
 </script>
 </body>

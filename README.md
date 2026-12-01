@@ -1,6 +1,6 @@
 # Proposta · Zeh Motoca
 
-Landing de venda do sistema para a **Zeh Motoca Fortaleza** (@zehmotocafortaleza), com foco nas integrações: SafeLock, rastreamento, DETRAN, banco e VozChat.
+Landing do sistema da **Zeh Motoca Fortaleza** (@zehmotocafortaleza), também para apresentar às outras filiais, com foco nas integrações: Brick, rastreamento, DETRAN, banco e VozChat.
 
 No ar: https://pedcastr.github.io/proposta-zehmotoca/
 
@@ -10,4 +10,6 @@ No ar: https://pedcastr.github.io/proposta-zehmotoca/
 | `og-image.png` | Arte de preview ao compartilhar o link (1200×630) |
 | `img/arte-whatsapp.png` | Arte quadrada (1080×1080) para redes sociais |
 
-Os nomes e valores das telas animadas são de demonstração.
+As telas do sistema ficam em `img/sistema/` e as do app e das lojas em `img/app/`.
+
+Os nomes e valores das telas são de demonstração.
